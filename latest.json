@@ -1,0 +1,28 @@
+{
+    "version":  "6.9.1",
+    "code":  60901,
+    "notes":  "Smart phone can does automatically update latest app version",
+    "min_version":  "",
+    "published_at":  "2026-12-13T10.54.45Z",
+    "commit":  "a5d4be2",
+    "apks":  {
+                 "arm64-v8a":  {
+                                   "url":  "https://raw.githubusercontent.com/abtpltd/RSalesApk-updates/main/RSales-6.9.1-arm64-v8a.apk",
+                                   "sha256":  "a3db57eb3cdd8401a4ee36bcd0f84bc7392dd8faaaeaaa8e5d54a088d33deee3",
+                                   "size":  41309144,
+                                   "version_code":  62901
+                               },
+                 "armeabi-v7a":  {
+                                     "url":  "https://raw.githubusercontent.com/abtpltd/RSalesApk-updates/main/RSales-6.9.1-armeabi-v7a.apk",
+                                     "sha256":  "16ec3532e25cacf9e71eefe6fa874ed67421969b88c88f2e374c2aed151844a4",
+                                     "size":  38424138,
+                                     "version_code":  61901
+                                 },
+                 "x86_64":  {
+                                "url":  "https://raw.githubusercontent.com/abtpltd/RSalesApk-updates/main/RSales-6.9.1-x86_64.apk",
+                                "sha256":  "105d4fa54216a567132e17ec9aa1f0454b0e1d2ccf9ba2f781e1364a1b6bd9df",
+                                "size":  44110803,
+                                "version_code":  64901
+                            }
+             }
+}
