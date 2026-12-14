@@ -1,0 +1,28 @@
+{
+    "version":  "6.9.2",
+    "code":  60902,
+    "notes":  "App support auto update",
+    "min_version":  "",
+    "published_at":  "2026-12-14T10.46.55Z",
+    "commit":  "2a8d81b",
+    "apks":  {
+                 "arm64-v8a":  {
+                                   "url":  "https://github.com/abtpltd/RSalesApk-updates/releases/download/v6.9.2/RSales-6.9.2-arm64-v8a.apk",
+                                   "sha256":  "773fa464c0f781b51e3c7dd47185b1d1a62896facdcd0d5c366395051ef198b3",
+                                   "size":  41309144,
+                                   "version_code":  62902
+                               },
+                 "armeabi-v7a":  {
+                                     "url":  "https://github.com/abtpltd/RSalesApk-updates/releases/download/v6.9.2/RSales-6.9.2-armeabi-v7a.apk",
+                                     "sha256":  "4de56e6afdde1b9d15c1dd0be9f4ab4e656bc85a2975142b4bb45d373d047225",
+                                     "size":  38424138,
+                                     "version_code":  61902
+                                 },
+                 "x86_64":  {
+                                "url":  "https://github.com/abtpltd/RSalesApk-updates/releases/download/v6.9.2/RSales-6.9.2-x86_64.apk",
+                                "sha256":  "b7ee51f5f4d0575fb2489713258af1381038a9404545b217dabc9ee07d76ddbe",
+                                "size":  44110803,
+                                "version_code":  64902
+                            }
+             }
+}
